@@ -29,7 +29,10 @@ The project demonstrates database security through authentication, access contro
 - presentation/ – PowerPoint presentation.
 
 ## Group
-Four members.
+Amos Kabashi 2420961
+Prince Kanyembo 2420926
+Mercyton Sinkala 2420931
+John B Mumba 2420949
 
 ## Course
 BIT3360 – Advanced Databases.
